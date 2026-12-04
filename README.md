@@ -1,4 +1,4 @@
-# Credit Scoring: Previsão de Inadimplência em Clientes de Cartão de Crédito
+# Aprendizado de Máquina Aplicado à Avaliacão de Crédito: Previsão de Inadimplência em Clientes de Cartão de Crédito
 
 ## 📌 Sobre o Projeto
 Este projeto apresenta o desenvolvimento de modelos preditivos utilizando técnicas de Big Data e Machine Learning para prever a inadimplência de clientes de cartão de crédito em Taiwan. O objetivo principal é auxiliar na gestão de riscos e na formulação de políticas de crédito eficazes, minimizando perdas financeiras para as instituições.
